@@ -3,7 +3,7 @@
 This repository contains the dataset and code for our paper titled [e-THERAPIST: I suggest you to cultivate a mindset of positivity and nurture uplifting thoughts](https://aclanthology.org/2023.emnlp-main.861.pdf)
 
 ## Code
-The folder eTherapist contains the code for the proposed eTherapist architecture.
+The folder eTherapist.zip contains the code for the proposed eTherapist architecture.
 
 ## PsyCon Dataset Request Access
 
